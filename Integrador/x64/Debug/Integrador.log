@@ -1,0 +1,6 @@
+﻿  Button.cpp
+  Game.cpp
+C:\Users\Axel\source\repos\Nueva carpeta\Integrador\Button.cpp(20,40): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Axel\source\repos\Nueva carpeta\Integrador\Button.cpp(20,28): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+  Generando código...
+  Integrador.vcxproj -> C:\Users\Axel\source\repos\Nueva carpeta\Integrador\x64\Debug\Integrador.exe

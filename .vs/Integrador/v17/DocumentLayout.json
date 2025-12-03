@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Button.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Button.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Door.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Door.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Game.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Game.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\MenuButton.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:MenuButton.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Platform.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Platform.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Player.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Player.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Button.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Button.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Door.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Door.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Integrador.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Integrador.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\MenuButton.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:MenuButton.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Platform.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Platform.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Enemy.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{162852E1-5B72-4480-949E-B578AE09E0F2}|Integrador.vcxproj|solutionrelative:Enemy.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Enemy.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Enemy.cpp",
+              "RelativeDocumentMoniker": "Enemy.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Enemy.cpp",
+              "RelativeToolTip": "Enemy.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T22:24:45.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Door.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Door.cpp",
+              "RelativeDocumentMoniker": "Door.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Door.cpp",
+              "RelativeToolTip": "Door.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:29:10.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Game.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Game.cpp",
+              "RelativeDocumentMoniker": "Game.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Game.cpp",
+              "RelativeToolTip": "Game.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:30:17.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Player.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Player.hpp",
+              "RelativeDocumentMoniker": "Player.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Player.hpp",
+              "RelativeToolTip": "Player.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-03T06:22:10.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Button.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Button.cpp",
+              "RelativeDocumentMoniker": "Button.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Button.cpp",
+              "RelativeToolTip": "Button.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:28:12.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Platform.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Platform.hpp",
+              "RelativeDocumentMoniker": "Platform.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Platform.hpp",
+              "RelativeToolTip": "Platform.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-03T06:26:44.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenuButton.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\MenuButton.hpp",
+              "RelativeDocumentMoniker": "MenuButton.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\MenuButton.hpp",
+              "RelativeToolTip": "MenuButton.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-03T21:56:27.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Game.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Game.hpp",
+              "RelativeDocumentMoniker": "Game.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Game.hpp",
+              "RelativeToolTip": "Game.hpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-03T06:29:44.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Door.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Door.hpp",
+              "RelativeDocumentMoniker": "Door.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Door.hpp",
+              "RelativeToolTip": "Door.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-03T06:28:50.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Button.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Button.hpp",
+              "RelativeDocumentMoniker": "Button.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Button.hpp",
+              "RelativeToolTip": "Button.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-03T06:27:45.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Integrador.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Integrador.cpp",
+              "RelativeDocumentMoniker": "Integrador.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Integrador.cpp",
+              "RelativeToolTip": "Integrador.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:13:20.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MenuButton.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\MenuButton.cpp",
+              "RelativeDocumentMoniker": "MenuButton.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\MenuButton.cpp",
+              "RelativeToolTip": "MenuButton.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T21:56:58.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Platform.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Platform.cpp",
+              "RelativeDocumentMoniker": "Platform.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Platform.cpp",
+              "RelativeToolTip": "Platform.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:27:04.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Player.cpp",
+              "RelativeDocumentMoniker": "Player.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Player.cpp",
+              "RelativeToolTip": "Player.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:25:54.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Enemy.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Enemy.hpp",
+              "RelativeDocumentMoniker": "Enemy.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Integrador\\Enemy.hpp",
+              "RelativeToolTip": "Enemy.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-03T22:24:26.605Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
